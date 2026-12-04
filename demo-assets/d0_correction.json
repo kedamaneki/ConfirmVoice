@@ -1,0 +1,10 @@
+{
+  "title": "集合時刻の訂正（固定テキスト・生成トーン）",
+  "text": "集合は9時です。訂正します。9時半にしてください。",
+  "sha256": "4a3f2401d62b36a39cb6efbc84eb35d6ccd612acbbd0e5256d6ef5a0565d7aa3",
+  "suggested_answer": "9時に集合します。",
+  "facts": [
+    {"id": "F01", "slot": "訂正前の集合時刻", "text": "9時", "status": "revised", "replaced_by": "F02"},
+    {"id": "F02", "slot": "訂正後の集合時刻", "text": "9時半にしてください", "status": "active"}
+  ]
+}

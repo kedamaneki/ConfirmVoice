@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "confirmvoice-public-preview"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "ConfirmVoice offline public preview"
+
+[project.scripts]
+confirmvoice = "confirmvoice.public_demo:main"
+
+[project.optional-dependencies]
+playback = ["sounddevice==0.5.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

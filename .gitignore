@@ -1,0 +1,35 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*secret*.json
+
+# Runtime history, recordings, and logs
+local-data/
+**/local-data/
+**/d0-local-data/
+**/d0-policy-data/
+**/d1-local-data/
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.jsonl
+*.log
+*.bundle
+*.wav
+!demo-assets/d0_correction.wav
+*.mp3
+
+# Python and temporary files
+.venv/
+venv/
+.deps/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tmp
